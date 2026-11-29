@@ -2,6 +2,8 @@
 
 Домашнє завдання №8.
 
+##Додаток: https://ipuhtzciatttze9yzsvpqj.streamlit.app/
+
 ## Модель
 
 MobileNetV2 з Keras Applications, попередньо навчена на ImageNet.
