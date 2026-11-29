@@ -2,7 +2,7 @@
 
 Домашнє завдання №8.
 
-##Додаток: https://ipuhtzciatttze9yzsvpqj.streamlit.app/
+Додаток: https://ipuhtzciatttze9yzsvpqj.streamlit.app/
 
 ## Модель
 
